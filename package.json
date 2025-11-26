@@ -1,0 +1,15 @@
+{
+  "name": "dnd-dice-roller",
+  "version": "1.0.0",
+  "description": "Mobile 3D dice roller for D&D",
+  "private": true,
+  "scripts": {
+    "dev": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview",
+    "install-all": "cd client && npm install"
+  },
+  "keywords": ["dice", "dnd", "3d", "mobile"],
+  "author": "",
+  "license": "MIT"
+}
